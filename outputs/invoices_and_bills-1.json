@@ -1,0 +1,22 @@
+{
+    "invoice_number": "INV-2026-104",
+    "invoice_date": "15/01/2026",
+    "due_date": "30/01/2026",
+    "billed_by": "PixelCraft Studios (Freelance)",
+    "billed_to": "Rohan Sharma TechStart Ups Inc. Mumbai, India",
+    "line_items": [
+        {
+            "description": "Landing Page Design & Development",
+            "qty": 1,
+            "rate": "15,000 INR",
+            "amount": "15,000 INR"
+        }
+    ],
+    "subtotal": "15,000 INR",
+    "discount": null,
+    "tax_or_gst": "2,700 INR",
+    "total_amount": "17,700 INR",
+    "currency": "INR",
+    "payment_method": "Bank Transfer / NEFT",
+    "notes": null
+}

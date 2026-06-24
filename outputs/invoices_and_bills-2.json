@@ -1,0 +1,28 @@
+{
+    "invoice_number": "BILL-99482",
+    "invoice_date": "24/03/2026",
+    "due_date": null,
+    "billed_by": "FreshMart Supermarket",
+    "billed_to": "Ananya Iyer",
+    "line_items": [
+        {
+            "description": "Premium Basmati Rice 5kg",
+            "quantity": 1,
+            "rate": "650 INR",
+            "amount": "650 INR"
+        },
+        {
+            "description": "Organic Cold-Pressed Coconut Oil 1L",
+            "quantity": 2,
+            "rate": "400 INR",
+            "amount": "800 INR"
+        }
+    ],
+    "subtotal": "1,450 INR",
+    "discount": null,
+    "tax_or_gst": "72.50 INR",
+    "total_amount": "1,522.50 INR",
+    "currency": "INR",
+    "payment_method": "UPI (Google Pay)",
+    "notes": null
+}

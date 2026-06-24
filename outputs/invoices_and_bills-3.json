@@ -1,0 +1,28 @@
+{
+    "invoice_number": "JOB-2026-883",
+    "invoice_date": "12/05/2026",
+    "due_date": "12/05/2026",
+    "billed_by": "Apex Motors Workshop",
+    "billed_to": "Vikram Malhotra",
+    "line_items": [
+        {
+            "description": "Periodic Car Service (Oil & Filter Change)",
+            "quantity": 1,
+            "rate": 3500,
+            "amount": 3500
+        },
+        {
+            "description": "Brake Pad Replacement (Front)",
+            "quantity": 1,
+            "rate": 1800,
+            "amount": 1800
+        }
+    ],
+    "subtotal": 5300,
+    "discount": null,
+    "tax_or_gst": 954,
+    "total_amount": 6254,
+    "currency": "INR",
+    "payment_method": "Credit Card",
+    "notes": null
+}
